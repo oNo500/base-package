@@ -1,0 +1,3 @@
+import { composeConfig } from '@infra-x/eslint-config'
+
+export default composeConfig()

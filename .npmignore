@@ -1,0 +1,8 @@
+src/
+tests/
+.github/
+eslint.config.ts
+tsdown.config.ts
+tsconfig.json
+coverage/
+*.tsbuildinfo
